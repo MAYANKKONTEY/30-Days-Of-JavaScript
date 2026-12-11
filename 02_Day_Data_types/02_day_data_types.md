@@ -23,7 +23,7 @@
 		- [Primitive Data Types](#primitive-data-types)
 		- [Non-Primitive Data Types](#non-primitive-data-types)
 	- [Numbers](#numbers)
-		- [Declaring Number Data Types](#declaring-number-data-types)
+		- [Declaring Number Data Types # 
 		- [Math Object](#math-object)
 			- [Random Number Generator](#random-number-generator)
 	- [Strings](#strings)
